@@ -1,0 +1,15 @@
+replicaCount: 1
+
+image:
+  repository: akramzender/debug-ubuntu
+  tag: "ubuntu-debug-ubuntu-v1.0"
+  pullPolicy: IfNotPresent
+
+namespace: debug-ubuntu
+
+service:
+  type: ClusterIP
+  port: 80
+
+app:
+  name: debug-ubuntu
